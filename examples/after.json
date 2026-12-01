@@ -1,0 +1,23 @@
+{
+  "captured_at": "2026-12-01T10:00:00+08:00",
+  "assets": [
+    {
+      "id": "DEMO-WEB",
+      "scheme": "https",
+      "headers": {
+        "x-content-type-options": "nosniff",
+        "strict-transport-security": "max-age=31536000",
+        "content-security-policy": "default-src 'self'"
+      }
+    },
+    {
+      "id": "DEMO-OUTSIDE",
+      "scheme": "https",
+      "headers": {
+        "x-content-type-options": "nosniff",
+        "strict-transport-security": "max-age=31536000",
+        "content-security-policy": "default-src 'self'; frame-ancestors 'self'"
+      }
+    }
+  ]
+}
